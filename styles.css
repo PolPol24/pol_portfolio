@@ -416,6 +416,45 @@ body {
   color: #849286;
   font-size: 0.74rem;
 }
+.pdf-activity-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.pdf-activity-card {
+  min-width: 0;
+  padding: 18px;
+  border: 1px solid #d3e0cd;
+  border-radius: 16px;
+  background: #fffef9;
+  box-shadow: 0 6px 14px rgb(53 84 59 / 0.05);
+}
+.pdf-activity-card h3 {
+  margin: 0 0 14px;
+  color: var(--forest);
+  font:
+    600 1.35rem "Fredoka",
+    Arial,
+    sans-serif;
+}
+.pdf-activity-card iframe {
+  display: block;
+  width: 100%;
+  height: min(75vh, 850px);
+  min-height: 520px;
+  border: 1px solid #d3e0cd;
+  border-radius: 10px;
+  background: #f1f6ed;
+}
+.pdf-activity-card p {
+  margin: 14px 0 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+.pdf-activity-card a {
+  color: #4b7954;
+  font-weight: 700;
+}
 
 .contact {
   display: grid;
@@ -710,8 +749,16 @@ dialog button {
   }
   .grid,
   .activity-grid,
+  .pdf-activity-grid,
   .home-links {
     grid-template-columns: 1fr;
+  }
+  .pdf-activity-card {
+    padding: 14px;
+  }
+  .pdf-activity-card iframe {
+    height: 70vh;
+    min-height: 420px;
   }
   .activities {
     margin-inline: -20px;
