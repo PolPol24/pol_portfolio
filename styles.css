@@ -384,6 +384,10 @@ body {
   display: block;
   object-fit: cover;
 }
+#examinations-grid .activity-card img {
+  object-fit: contain;
+  background: #f1f6ed;
+}
 .image-placeholder {
   align-items: end;
   padding: 17px;

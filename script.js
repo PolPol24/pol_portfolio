@@ -15,7 +15,11 @@ const activities = {
     },
   ],
   examinations: [
-    { title: "Your first examination", date: "Coming soon", image: null },
+    {
+      title: "DCIT 26 — Application Development and Emerging Technology",
+      date: "Midterm examination",
+      image: "assets/activities/Midterm_Score.jpg",
+    },
   ],
 };
 
