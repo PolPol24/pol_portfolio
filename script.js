@@ -6,6 +6,21 @@ const activities = {
       date: "Graded quiz",
       images: ["assets/quiz1_1.png", "assets/quiz1_2.png"],
     },
+    {
+      title: "Emerging Technologies — Quiz 2",
+      date: "Graded quiz",
+      image: "assets/Quiz_2.png",
+    },
+    {
+      title: "Emerging Technologies — Quiz 3",
+      date: "Graded quiz",
+      image: "assets/Quiz_3.png",
+    },
+    {
+      title: "Emerging Technologies — Quiz 4",
+      date: "Graded quiz",
+      image: "assets/Quiz_4.png",
+    },
   ],
   laboratory: [
     {

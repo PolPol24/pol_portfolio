@@ -384,6 +384,7 @@ body {
   display: block;
   object-fit: cover;
 }
+#quizzes-grid .activity-card img,
 #examinations-grid .activity-card img {
   object-fit: contain;
   background: #f1f6ed;
