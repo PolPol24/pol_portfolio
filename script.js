@@ -17,7 +17,7 @@ const activities = {
       image: "assets/Quiz_3.png",
     },
     {
-      title: "Emerging Technologies — Quiz 4",
+      title: "Emerging Technologies — Midterm Long Quiz",
       date: "Graded quiz",
       image: "assets/Quiz_4.png",
     },
