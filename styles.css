@@ -391,7 +391,8 @@ body {
 }
 #quizzes-grid .activity-card img[src$="Quiz_2.png"],
 #quizzes-grid .activity-card img[src$="Quiz_3.png"],
-#quizzes-grid .activity-card img[src$="Quiz_4.png"] {
+#quizzes-grid .activity-card img[src$="Quiz_4.png"],
+#quizzes-grid .activity-card img[src$="Quiz_5.png"] {
   object-fit: cover;
 }
 .image-placeholder {
